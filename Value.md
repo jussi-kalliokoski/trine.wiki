@@ -3,7 +3,7 @@
 * [`any::equals(any)`](#equals)
 * [`any::is(any)`](#is)
 * [`any::prop(string)`](#prop)
-* [`<T>::toFunction()`](#toFunction)
+* [`<T>::toFunction()`](#tofunction)
 
 ## [`equals`](../blob/master/src/value/equals.js)
 
