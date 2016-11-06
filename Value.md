@@ -5,7 +5,7 @@
 * [`any::prop(string)`](#prop)
 * [`<T>::toFunction()`](#toFunction)
 
-## [`equals`](../../blob/master/src/value/equals.js)
+## [`equals`](../blob/master/src/value/equals.js)
 
 Returns the strict equality of the two operands.
 
@@ -25,7 +25,7 @@ this::equals(right)
 "bar"::equals("bar") // true
 ```
 
-## [`is`](../../blob/master/src/value/is.js)
+## [`is`](../blob/master/src/value/is.js)
 
 Determine if the bound value is the same as the specified value.
 
@@ -45,7 +45,7 @@ this::is(value)
 "foo"::is("bar") // false
 ```
 
-## [`prop`](../../blob/master/src/value/prop.js)
+## [`prop`](../blob/master/src/value/prop.js)
 
 Returns the value of the property by given key.
 
@@ -64,7 +64,7 @@ this::prop(key)
 [1,2,3]::prop("length") // 3
 ```
 
-## [`toFunction`](../../blob/master/src/value/toFunction.js)
+## [`toFunction`](../blob/master/src/value/toFunction.js)
 
 Returns a function that always returns the given value.
 
