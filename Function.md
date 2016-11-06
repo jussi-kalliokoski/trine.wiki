@@ -2,7 +2,7 @@
 
 * [`<T>::partial(...any)`](#partial)
 
-## [`partial`](../../blob/master/src/function/partial.js)
+## [`partial`](../blob/master/src/function/partial.js)
 
 Returns a version of the function that has given parameters prefilled and passes given parameters through to the original, denoted by placeholders.
 
