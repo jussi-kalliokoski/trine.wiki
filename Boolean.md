@@ -5,7 +5,7 @@
 * [`boolean::or(boolean)`](#or)
 * [`boolean::xor(boolean)`](#xor)
 
-## [`and`](../../blob/master/src/boolean/and.js)
+## [`and`](../blob/master/src/boolean/and.js)
 
 Returns true if both operands are true.
 
@@ -27,7 +27,7 @@ false::and(true) // false
 false::and(false) // false
 ```
 
-## [`not`](../../blob/master/src/boolean/not.js)
+## [`not`](../blob/master/src/boolean/not.js)
 
 Returns the negation of the boolean.
 
@@ -45,7 +45,7 @@ true::not() // false
 false::not() // true
 ```
 
-## [`or`](../../trine/blob/master/src/boolean/or.js)
+## [`or`](../trine/blob/master/src/boolean/or.js)
 
 Returns true if either of the operands is true.
 
@@ -67,7 +67,7 @@ false::or(true) // true
 false::or(false) // false
 ```
 
-## [`xor`](../../blob/master/src/boolean/xor.js)
+## [`xor`](../blob/master/src/boolean/xor.js)
 
 Returns true if one and only one of the conditions is true.
 
